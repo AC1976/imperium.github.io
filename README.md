@@ -51,10 +51,10 @@ Imperium is Build for iPad to maximize functionality whilst keeping visibility. 
 
 *Last updated: 3 December 2026*
 
-**The short version: Imperium does not collect any data. Everything you enter stays on your iPad.**
+**The short version: Imperium does not collect any data. Your data is kept on your iPad, with a daily backup in your own iCloud Drive. The developer never receives any of it.**
 
 ### What Imperium stores
-Imperium stores the information you enter on your device only. That covers properties, lessees, leases, invoices, expenses, scanned documents and settings. It has no user accounts, no servers and no iCloud sync. The developer cannot see, access or receive any of it, including the backups described below.
+Imperium stores the information you enter on your iPad. That covers properties, lessees, leases, invoices, expenses, scanned documents and settings. The only copies made elsewhere are the backups described below, which go to your own iCloud Drive or wherever you choose to save them. Imperium has no user accounts and the developer runs no servers, so the developer cannot see, access or receive any of your data, including your backups. Your data is not synced between devices.
 
 ### What Imperium does not do
 - No analytics, tracking or advertising.
