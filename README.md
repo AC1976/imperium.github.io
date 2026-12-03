@@ -39,20 +39,22 @@ Imperium is Build for iPad to maximize functionality whilst keeping visibility. 
 ### Siri
 - Ask Siri for a status overview, or for your open invoices. From that list you can mark an invoice paid or send a reminder.
 
+### Widget and backups
+- Add the Open Invoices widget to your Home Screen to see what's due or overdue at a glance. Tap an invoice to record the payment.
+- Imperium backs up your data daily to your iCloud Drive. You can also save a backup anywhere, and restore from any backup.
+
 **Requirements:** an iPad with iPadOS 27 or later. Sending invoices by email needs an account set up in the Mail app. Apple Intelligence is optional; without it, Imperium falls back to its own pattern matching when reading expenses.
 
 ---
 
 ## Privacy Policy
 
-*Last updated: 20 October 2026*
+*Last updated: 3 December 2026*
 
 **The short version: Imperium does not collect any data. Everything you enter stays on your iPad.**
 
 ### What Imperium stores
-Imperium stores the information you enter on your device only. That covers properties, lessees, leases, invoices, expenses, scanned documents and settings. It has no user accounts, no servers and no iCloud sync. The developer cannot see, access or receive any of it.
-
-Imperium can save backups of your data to your *own* iCloud Drive. These are stored in your iCloud account and are not accessible to the developer. Nothing is collected, tracked or shared.
+Imperium stores the information you enter on your device only. That covers properties, lessees, leases, invoices, expenses, scanned documents and settings. It has no user accounts, no servers and no iCloud sync. The developer cannot see, access or receive any of it, including the backups described below.
 
 ### What Imperium does not do
 - No analytics, tracking or advertising.
@@ -73,12 +75,12 @@ A few features rely on Apple's system services, which fall under [Apple's Privac
 Invoices, reminders, indexation letters and VAT reports are sent only when you choose to, through the Mail app and your own email account, or through the share sheet. Once sent, they're handled by your email provider and the recipient.
 
 ### Backups
-Your data is part of your iPad's device backup (iCloud Backup or a backup to your computer) if you have that turned on. Those backups are managed by you and Apple.
-
-Imperium can save backups of your data to your own iCloud Drive. These are stored in your iCloud account and are not accessible to the developer. Nothing is collected, tracked or shared.
+- **Daily backup:** Imperium saves a daily backup file of your data to your own iCloud Drive, in the Imperium folder (or on your iPad, under On My iPad → Imperium, if iCloud Drive is off). It's stored in your iCloud account under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/), and the developer has no access to it. You can turn the daily backup off in Settings → Backup.
+- **Back Up Now:** saves or sends a backup file wherever you choose, through the share sheet. Where it goes is up to you.
+- **Device backup:** your data is also part of your iPad's own backup (iCloud Backup or a backup to your computer) if you have that turned on.
 
 ### Deleting your data
-Delete records inside the app, or delete the app to remove all of its data from your iPad. Existing device backups keep a copy until they're replaced or deleted.
+Delete records inside the app, or delete the app to remove all of its data from your iPad. Backup files in iCloud Drive or wherever you saved them stay until you delete them, for example in the Files app. Existing device backups keep a copy until they're replaced or deleted.
 
 ### Children
 Imperium is a business app and is not directed at children.
@@ -99,10 +101,13 @@ Email support@crassus.pro with a short description of the issue and your iPadOS 
 ### Frequently asked questions
 
 **Can I use Imperium on more than one device?**
-No. Imperium is iPad-only and keeps its data on one device, so invoice numbers are always unique and free of gaps.
+No. Imperium is iPad-only and keeps its data on one device, so invoice numbers are always unique and free of gaps. To move to a new iPad, restore a backup there (see below).
 
 **How do I back up my data?**
-Your data is included in your iPad's regular backup (iCloud Backup or Finder). Restoring that backup to a new iPad brings your data with it.
+Imperium saves a daily backup to iCloud Drive → Imperium → Backups. For an extra copy, use Settings → Backup → Back Up Now… to save or send a backup anywhere. Your data is also included in your iPad's regular backup (iCloud Backup or Finder).
+
+**How do I restore a backup?**
+Go to Settings → Backup → Restore from Backup…, or open a `.imperium` file from the Files app. Imperium checks the file first and shows its date and contents. Restoring replaces all current data; a copy of your data from before the restore is saved first.
 
 **Sending an invoice says Mail isn't set up.**
 Imperium sends through the Mail app. Add an email account under Settings → Apps → Mail → Mail Accounts. You can also export and share the PDF another way using the share sheet.
